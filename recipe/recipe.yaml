@@ -32,7 +32,7 @@ requirements:
     - make
   host:
     - octave >=9.1.0
-    - octave-datatypes >=1.1.0
+    - octave-datatypes >=1.2.0
   run:
     - octave >=9.1.0
     - octave-datatypes >=1.1.0
