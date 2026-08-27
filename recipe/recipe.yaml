@@ -1,6 +1,6 @@
 context:
   name: statistics
-  version: "1.8.2"
+  version: "1.9.1"
 
 package:
   name: octave-${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/gnu-octave/statistics/releases/download/release-${{ version }}/statistics-${{ version }}.tar.gz
-  sha256: 8fa162c3d832fef5f71b0b1a5d23a26442869c23b85c9c70502d40323b9ab9fc
+  sha256: ba38c3c520bd865053306f32c81da349943a5e32c537ce732d48dd0301666147
   target_directory: ${{ name }}
 
 build:
