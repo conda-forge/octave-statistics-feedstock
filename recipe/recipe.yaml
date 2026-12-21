@@ -1,6 +1,6 @@
 context:
   name: statistics
-  version: "1.8.2"
+  version: "2.1.4"
 
 package:
   name: octave-${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/gnu-octave/statistics/releases/download/release-${{ version }}/statistics-${{ version }}.tar.gz
-  sha256: 8fa162c3d832fef5f71b0b1a5d23a26442869c23b85c9c70502d40323b9ab9fc
+  sha256: 09f3cca21c2257f92721497e1e28ae259328204ffe4dbbdbf40f36695c7cc051
   target_directory: ${{ name }}
 
 build:
@@ -31,11 +31,11 @@ requirements:
     - ${{ compiler('cxx') }}
     - make
   host:
-    - octave >=9.1.0
-    - octave-datatypes >=1.2.0
+    - octave >=11.1.0
+    - octave-datatypes >=1.5.0
   run:
-    - octave >=9.1.0
-    - octave-datatypes >=1.1.0
+    - octave >=11.1.0
+    - octave-datatypes >=1.5.0
 
 tests:
   - script: |
